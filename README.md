@@ -5,7 +5,7 @@
 <h3 align="center">Online Payment Gateway of Bangladesh</h3>
 
 <p align="center">
-  Accept <b>bKash, Nagad, Rocket, Upay, card and bank</b> payments with one clean API.<br />
+  Accept <b>bKash, Nagad, Rocket, Upay and bank</b> payments with one clean API.<br />
   Create a payment, redirect the customer, verify the result — NagorikPay handles the rest.
 </p>
 
@@ -21,7 +21,6 @@
   <img src="https://img.shields.io/badge/Nagad-Orange-f6921e?style=flat-square" alt="Nagad" />
   <img src="https://img.shields.io/badge/Rocket-Purple-8c3494?style=flat-square" alt="Rocket" />
   <img src="https://img.shields.io/badge/Upay-Yellow-ffc20e?style=flat-square" alt="Upay" />
-  <img src="https://img.shields.io/badge/Card-Visa%20%2F%20Mastercard-1a1f71?style=flat-square" alt="Card" />
   <img src="https://img.shields.io/badge/Bank-Transfer-2ea44f?style=flat-square" alt="Bank" />
 </p>
 
@@ -51,7 +50,7 @@ sequenceDiagram
     M->>N: POST /api/payment/create
     N-->>M: payment_url
     M-->>C: Redirect to NagorikPay checkout
-    C->>N: Pays with bKash / Nagad / Rocket / card
+    C->>N: Pays with bKash / Nagad / Rocket
     N-->>M: Webhook (HMAC-SHA256 signed)
     M->>N: POST /api/transaction/verify
     N-->>M: status: completed
@@ -178,13 +177,14 @@ Official NagorikPay integration modules are published in this GitHub account, on
 | Module | Platform | Repository |
 | --- | --- | --- |
 | WHMCS Payment Gateway | WHMCS | [nagorikpay-whmcs-module](https://github.com/nagorikpay/nagorikpay-whmcs-module) |
-| SMM Panel Module | SMM Panel | [smm-panel-module-2](https://github.com/nagorikpay/smm-panel-module-2) |
+| SMM Panel Module 1 | SMM Panel | [smm-panel-module-1](https://github.com/nagorikpay/smm-panel-module-1) |
+| SMM Panel Module 2 | SMM Panel | [smm-panel-module-2](https://github.com/nagorikpay/smm-panel-module-2) |
 
 More modules are on the way. Need a module for your platform? Contact support below.
 
 ## Why NagorikPay?
 
-- **One API, every method** — bKash, Nagad, Rocket, Upay, card and bank behind a single integration
+- **One API, every method** — bKash, Nagad, Rocket, Upay and bank behind a single integration
 - **Direct settlement** — payments go directly between customer and merchant
 - **Secure by design** — API-key authentication, HMAC-signed webhooks, server-to-server verification
 - **Developer friendly** — REST + JSON, sandbox, live API tester and properly documented endpoints
