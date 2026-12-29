@@ -181,6 +181,17 @@ Official NagorikPay integration modules are published in this GitHub account, on
 | SMM Panel Module 2 | SMM Panel | [smm-panel-module-2](https://github.com/nagorikpay/smm-panel-module-2) |
 | Sketchware Module | Android (Sketchware) | [nagorikpay-sketchware-module](https://github.com/nagorikpay/nagorikpay-sketchware-module) |
 | WordPress / WooCommerce Module | WordPress | [nagorikpay-wordpress-module](https://github.com/nagorikpay/nagorikpay-wordpress-module) |
+| Laravel Package | Laravel | [nagorikpay-laravel](https://github.com/nagorikpay/nagorikpay-laravel) |
+| Flutter Package | Flutter | [nagorikpay-flutter](https://github.com/nagorikpay/nagorikpay-flutter) |
+| Android SDK | Android (Java) | [nagorikpay-android-sdk](https://github.com/nagorikpay/nagorikpay-android-sdk) |
+| PHP SDK + Postman | PHP | [nagorikpay-php-sdk](https://github.com/nagorikpay/nagorikpay-php-sdk) |
+| OpenCart Module | OpenCart | [nagorikpay-opencart](https://github.com/nagorikpay/nagorikpay-opencart) |
+| Easy Digital Downloads | WordPress | [nagorikpay-edd](https://github.com/nagorikpay/nagorikpay-edd) |
+| Dokan Module | WordPress / Dokan | [nagorikpay-dokan](https://github.com/nagorikpay/nagorikpay-dokan) |
+| Perfex CRM Module | Perfex CRM | [nagorikpay-perfex](https://github.com/nagorikpay/nagorikpay-perfex) |
+| Blesta Module | Blesta | [nagorikpay-blesta](https://github.com/nagorikpay/nagorikpay-blesta) |
+| HostBill Module | HostBill | [nagorikpay-hostbill](https://github.com/nagorikpay/nagorikpay-hostbill) |
+| ClientExec Module | ClientExec | [nagorikpay-clientexec](https://github.com/nagorikpay/nagorikpay-clientexec) |
 
 More modules are on the way. Need a module for your platform? Contact support below.
 
