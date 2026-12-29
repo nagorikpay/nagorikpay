@@ -179,6 +179,8 @@ Official NagorikPay integration modules are published in this GitHub account, on
 | WHMCS Payment Gateway | WHMCS | [nagorikpay-whmcs-module](https://github.com/nagorikpay/nagorikpay-whmcs-module) |
 | SMM Panel Module 1 | SMM Panel | [smm-panel-module-1](https://github.com/nagorikpay/smm-panel-module-1) |
 | SMM Panel Module 2 | SMM Panel | [smm-panel-module-2](https://github.com/nagorikpay/smm-panel-module-2) |
+| Sketchware Module | Android (Sketchware) | [nagorikpay-sketchware-module](https://github.com/nagorikpay/nagorikpay-sketchware-module) |
+| WordPress / WooCommerce Module | WordPress | [nagorikpay-wordpress-module](https://github.com/nagorikpay/nagorikpay-wordpress-module) |
 
 More modules are on the way. Need a module for your platform? Contact support below.
 
